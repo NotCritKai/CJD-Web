@@ -17,6 +17,7 @@ export default function Header() {
           <li><NavLink to="/treatments">Treatments</NavLink></li>
           <li><NavLink to="/cause-and-effect">Cause & Effect</NavLink></li>
           <li><NavLink to="/sources">Sources</NavLink></li>
+          <li><NavLink to="/quiz">Quiz</NavLink></li>
         </ul>
       </nav>
     </header>

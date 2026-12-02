@@ -1,0 +1,140 @@
+.quiz-page {
+  padding: 2rem;
+  min-height: calc(100vh - 100px);
+}
+
+.quiz-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.quiz-title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.question-container {
+  margin-top: 1.5rem;
+}
+
+.question-container h2 {
+  color: #333;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.option {
+  margin-bottom: 1rem;
+}
+
+.option label {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem;
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.option label:hover {
+  border-color: #007bff;
+  background: #f0f7ff;
+}
+
+.option input[type="radio"] {
+  margin-right: 0.75rem;
+  cursor: pointer;
+}
+
+.option input[type="radio"]:checked + * {
+  color: #007bff;
+  font-weight: 500;
+}
+
+.question-container form {
+  margin-top: 1.5rem;
+}
+
+.question-container button {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.question-container button:hover:not(:disabled) {
+  background: #0056b3;
+}
+
+.question-container button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.score-container {
+  text-align: center;
+  padding: 2rem;
+}
+
+.score-container h2 {
+  color: #333;
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+}
+
+.score-result {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.score-result strong {
+  color: #007bff;
+  font-size: 1.3rem;
+}
+
+.score-percentage {
+  font-size: 2rem;
+  color: #28a745;
+  font-weight: bold;
+  margin: 1rem 0;
+}
+
+.retake-btn {
+  padding: 0.75rem 2rem;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 1rem;
+}
+
+.retake-btn:hover {
+  background: #0056b3;
+}
+
+body {
+  background-color: #292b2e;
+  color: #ffffff;
+}
+
+.app-title {
+  color: #ffffff;
+  margin-top: 2rem;
+}
