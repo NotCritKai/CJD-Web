@@ -1,7 +1,7 @@
 import { useState } from "react";
-import Question from "../Components/Question";
-import qBank from "../Components/QuestionBank";
-import Score from "../Components/Score";
+import Question from "../components/Question";
+import qBank from "../components/QuestionBank";
+import Score from "../components/Score";
 import "../styles/Quiz.css";
 
 export default function Quiz() {

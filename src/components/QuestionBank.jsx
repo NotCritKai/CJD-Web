@@ -54,6 +54,17 @@ const qBank = [
     ],
     answer: "Brain biopsy or MRI",
   },
+  {
+    id: 6,
+    question: "Is there a treatment for CJD?",
+    options: [
+      "Yes, with medication",
+      "No, it is currently untreatable",
+      "Yes, with surgery",
+      "Yes, with physical therapy",
+    ],
+    answer: "No, it is currently untreatable",
+  },
 ];
 
 export default qBank;
